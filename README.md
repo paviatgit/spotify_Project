@@ -1,56 +1,51 @@
-# Spotify Performance Analysis: Does Danceability Drive Hits? 🎵📊
+# Spotify Data Analytics Project: Audio Features & Popularity 🎵📊
 
-## 📌 Project Overview
-As a Data Analyst for a fictional record label, I conducted this study to investigate the relationship between a track's audio features and its popularity. The goal was to determine if "High Danceability" (club-style) music is the primary driver of listener engagement or if other factors play a larger role.
+## ✨ Project Purpose
+This project was developed as a practical application of the skills I acquired through the **Google Data Analytics Professional Certificate (Coursera)**. Having completed the certification, I wanted to move beyond guided labs and demonstrate my ability to handle a real-world dataset from end-to-end: from SQL cleaning to interactive dashboarding.
 
-## 🛠️ Tech Stack
-* **Data Analysis:** SQL (Google BigQuery)
-* **Visualization:** Tableau Public
-* **Documentation:** GitHub & VS Code
-* **Data Source:** Spotify Track Metadata (Sample Dataset)
+## 🛠️ The Challenge
+The goal was to analyze Spotify track metadata to identify what audio characteristics (Danceability, Energy, Loudness) actually correlate with track popularity. I specifically tested the hypothesis that "High Danceability" is the main driver of a song's success.
 
----
-
-## 🔍 The SQL Workflow
-I used **BigQuery** to clean, validate, and transform the raw dataset.
-
-### 1. Data Cleaning & Validation
-I ensured data integrity by checking for duplicates and missing values to prevent skewed averages.
-* **Result:** Verified 50 unique track IDs with zero null values in critical metrics.
-
-### 2. Feature Engineering (Categorization)
-To make the data actionable for stakeholders, I used a `CASE` statement to segment tracks into categories:
-* **High Danceability:** Score ≥ 0.7
-* **Medium Danceability:** Score 0.41 - 0.69
-* **Low Danceability:** Score ≤ 0.4
-
-### 📈 Key Finding
-My SQL aggregation revealed a surprising trend: **Medium Danceability tracks actually carry the highest average popularity score**, outperforming "High Danceability" club tracks by a significant margin.
+## 🏗️ Tech Stack & Workflow
+* **Data Cleaning & Analysis:** SQL (Google BigQuery)
+* **Data Visualization:** Tableau Public
+* **Version Control:** Git & GitHub via VS Code
 
 ---
 
-## 📊 Data Visualization (Tableau)
-I built an interactive dashboard to communicate these findings to the A&R (Artist & Repertoire) team.
+## 🔍 SQL Deep Dive (BigQuery)
+In this phase, I applied the **"Ask, Prepare, Process, Analyze"** framework from the Google certification.
 
-**The Dashboard includes:**
-* **Popularity Comparison:** A bar chart visualizing the performance gap between danceability tiers.
-* **Correlation Deep-Dive:** A scatter plot analyzing the relationship between **Energy** and **Loudness**, showing how these features cluster for the top 10% of popular songs.
-
-[👉 View the Interactive Dashboard on Tableau Public](https://public.tableau.com/views/Spotify_Analysis_Portfolio/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+1.  **Data Integrity:** I performed validation checks to ensure zero duplicate `track_id` entries and verified that popularity scores were within the logical 0-100 range.
+2.  **Categorization (CASE Statements):** I engineered a new feature, `dance_category`, to segment tracks into High, Medium, and Low danceability tiers for better stakeholder reporting.
+3.  **The Finding:** My analysis revealed that **Medium Danceability tracks actually outperform High Danceability tracks** in average popularity, suggesting that a balanced rhythmic profile is more universally appealing than extreme "club" energy.
 
 ---
 
-## 💡 Business Recommendations
-Based on the analysis, I recommend:
-1.  **Diversify Production:** Instead of focusing purely on high-energy club tracks, the label should invest in "Balanced/Mid-Tempo" rhythmic tracks which show higher listener retention.
-2.  **Targeting Loudness:** There is a clear correlation between track loudness and popularity; ensuring high-quality mastering at modern loudness standards is critical for chart success.
+## 📊 Tableau Dashboard
+I translated my SQL results into a visual format to tell a clear data story.
+
+**Dashboard Highlights:**
+* **Average Popularity by Tier:** Clearly shows the performance lead of Medium-tier tracks.
+* **Energy vs. Loudness Scatter Plot:** Used to identify clusters of high-performing tracks.
+
+[👉 View the Interactive Tableau Dashboard Here](https://public.tableau.com/views/Spotify_Analysis_Portfolio/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
-## 🔮 Future Improvements
-* **Scaling:** Pointing the SQL logic at the full Spotify Web API (Millions of rows).
-* **Genre Analysis:** Breaking down trends by Genre to see if "Medium Danceability" holds true for Hip-Hop vs. Country.
+## 🎓 Learning Outcomes
+By completing this project, I successfully demonstrated:
+* The ability to write complex **CASE statements** and **Aggregations** in SQL.
+* Proficiency in translating business questions into technical queries.
+* The skill of creating **interactive dashboards** that provide actionable insights.
 
 ---
-**Contact Information**
+
+## 📂 Project Structure
+* `analysis.sql`: Contains the full SQL script used for cleaning and analysis.
+* `spotify_analysis_dataset.csv`: The dataset used for the project.
+* `screenshots/`: Visual proof of SQL query runs and dashboard results.
+
+---
+**Connect with Me**
 * **LinkedIn:** [www.linkedin.com/in/pavithra-krishnan2001]
